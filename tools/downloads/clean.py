@@ -10,7 +10,7 @@ for x in d:
     for sel in ['script','button','.btn-row','.page-tools','nav.chapter-nav','.done-btn','.save-note','.print-copy','.status','.cover-access','section.download','canvas','.jump','.prompt-tools','.soon','style']:
         for e in root.select(sel): e.decompose()
     for e in root.select('.padlet'):
-        n=s.new_tag('p',attrs={'class':'note'}); n.string='In the web version, the class Padlet wall is built in here. The password is on the Before the Live Session page in Canvas.'; e.replace_with(n)
+        n=s.new_tag('p',attrs={'class':'note'}); n.string='In the web version, the class Padlet wall is built in here. The link is also on the Before the Live Session page in Canvas.'; e.replace_with(n)
     for e in root.select('.no-print'): e.decompose()
     for e in root.select('.pulled'):
         n=s.new_tag('p',attrs={'class':'note'}); n.string='In the web version, your answers from earlier chapters appear here.'; e.replace_with(n)
