@@ -30,7 +30,7 @@ for x in d:
         e.name='p'; e.attrs={'class':['q']}
     for e in root.find_all(attrs={'aria-live':True}): del e['aria-live']
     for e in root.find_all(True):
-        for a in ['data-save','data-from','data-builder','for','name','aria-labelledby','aria-describedby','data-action','data-lock','role','tabindex','hidden','download','data-file']:
+        for a in ['scope','data-save','data-from','data-builder','for','name','aria-labelledby','aria-describedby','data-action','data-lock','role','tabindex','hidden','download','data-file']:
             if a in e.attrs: del e[a]
     if st=='week7-takeaway':
         art=root.find('article') or root
