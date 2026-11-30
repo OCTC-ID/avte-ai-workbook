@@ -81,7 +81,8 @@
     { href: 'resources/label-maker.html', title: 'Assignment label maker' },
     { href: 'resources/keep-learning.html', title: 'Keep learning' },
     { href: 'resources/session-slides.html', lock: 'part3', title: 'Session slides', when: 'Dec 1' },
-    { href: 'resources/annie-with-ai.html', lock: 'part3', title: 'Annie, done with AI', when: 'Dec 1' },
+    { href: 'resources/annie-with-ai.html', lock: 'part3', title: 'Annie with AI', when: 'Dec 1' },
+    { href: 'resources/course-ai-policy.html', lock: 'part3', title: 'Building your course AI policy', when: 'Dec 1' },
     { href: 'index.html#download', title: 'Download as PDF or EPUB' }
   ];
 
@@ -517,6 +518,14 @@
   });
 
   /* ---- Page buttons ---- */
+  /* ---- Copy a fixed block of text (Appendix E prompt) ---- */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-action="copy-static"]'), function (btn) {
+    btn.addEventListener('click', function () {
+      var src = document.querySelector(btn.getAttribute('data-copy'));
+      if (src) copyText(src.textContent, btn);
+    });
+  });
+
   Array.prototype.forEach.call(document.querySelectorAll('[data-action="print"]'), function (btn) {
     btn.addEventListener('click', function () { fields.forEach(mirror); window.print(); });
   });
