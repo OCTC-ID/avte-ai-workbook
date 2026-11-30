@@ -872,3 +872,65 @@ footer.site-footer {
   .worked { box-shadow: none; transform: none; }
   .worked::before { display: none; }
 }
+
+/* ---------- Appendix D: recreated Copilot chat ----------
+   A plain, generic chat look (no product logos): my prompts in bubbles
+   on the right, the AI's replies as text on the left. */
+.chat {
+  margin: 1rem 0 1.5rem; padding: 0 1.25rem 1.25rem;
+  background: #fff; border: 1px solid #d5dbe3; border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(20, 75, 142, .1);
+}
+.chat-head {
+  margin: 0 -1.25rem 1rem; padding: .6rem 1.25rem;
+  border-bottom: 1px solid #e3e8ef; font: 700 .9rem/1.4 var(--sans); color: var(--muted);
+}
+.chat .msg { margin: 0 0 1.25rem; }
+.chat .who { margin: 0 0 .25rem; font: 700 .72rem/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.chat .msg.me { display: flex; flex-direction: column; align-items: flex-end; }
+.chat .bubble {
+  max-width: 85%; padding: .6rem .9rem; border-radius: 18px 18px 4px 18px;
+  background: #e8ebfa; color: var(--ink);
+}
+.chat .bubble p, .chat .reply p { margin: 0 0 .6rem; }
+.chat .bubble > :last-child, .chat .reply > :last-child { margin-bottom: 0; }
+.chat .reply { max-width: 92%; }
+.chat .reply h4 { margin: 1rem 0 .3rem; font-size: 1rem; color: var(--blue-dark); }
+.chat details { margin: .4rem 0 .6rem; }
+.chat details > summary { cursor: pointer; color: var(--blue); font-weight: 600; font-size: .92rem; }
+.chat details[open] > summary { margin-bottom: .5rem; }
+.chat .attach { display: inline-block; padding: .2rem .6rem; border: 1px dashed #9aa6b8; border-radius: 6px; font-size: .85rem; color: var(--muted); background: #fff; }
+.chat .status-line { font-size: .82rem; color: var(--muted); font-style: italic; }
+.chat .quote-line { font-weight: 600; }
+.file-chip {
+  display: inline-flex !important; align-items: center; gap: .6rem;
+  padding: .45rem .8rem .45rem .5rem; border: 1px solid #d5dbe3; border-radius: 8px; background: #f7f9fc; font-size: .92rem;
+  max-width: 100%; overflow-wrap: anywhere;
+}
+.file-icon { display: inline-block; padding: .2rem .35rem; border-radius: 4px; background: var(--blue); color: #fff; font: 700 .62rem/1 var(--sans); letter-spacing: .05em; }
+@media (max-width: 600px) {
+  .chat { padding: 0 .85rem 1rem; }
+  .chat-head { margin: 0 -.85rem 1rem; padding: .6rem .85rem; }
+  .chat .bubble, .chat .reply { max-width: 100%; }
+}
+.doc-sheet { margin: 1rem 0 1.5rem; }
+.doc-sheet > summary { cursor: pointer; color: var(--blue); font-weight: 600; }
+.doc-page {
+  margin-top: .75rem; padding: 1.75rem 2rem; background: #fff; border: 1px solid #d5dbe3;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .12); font-family: Calibri, Carlito, var(--sans);
+}
+.doc-page .doc-title { font-weight: 700; font-size: 1.15rem; margin-top: 1rem; }
+.doc-page h4 { margin: 1.25rem 0 .4rem; color: var(--blue-dark); }
+@media (max-width: 600px) { .doc-page { padding: 1.1rem; } }
+.table-wrap { overflow-x: auto; }
+.score-table { width: 100%; border-collapse: collapse; margin: .75rem 0 1rem; font-size: .95rem; }
+.score-table th, .score-table td { border: 1px solid #d5dbe3; padding: .55rem .7rem; text-align: left; vertical-align: top; }
+.score-table thead th { background: var(--tint, #eef3fa); color: var(--blue-dark); }
+.score-table tbody th { font-weight: 700; color: var(--blue-dark); width: 30%; }
+.score-table td:nth-child(2) { white-space: nowrap; font-weight: 700; }
+.score-table tfoot th, .score-table tfoot td { font-weight: 700; background: #f7f9fc; }
+.tk-lines blockquote { margin: .3rem 0 .5rem; padding-left: .8rem; border-left: 3px solid var(--blue); font-style: italic; }
+@media print {
+  .chat details, .doc-sheet { display: block; }
+  .chat details > *, .doc-sheet > * { display: block; }
+}
