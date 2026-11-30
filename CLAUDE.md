@@ -13,6 +13,7 @@ For this workbook in particular:
 - Ask one plain question at a time. Avoid compressed either/or questions like "find this answer, or show they can do it?"; say what you're asking ("What would a student need to do to complete this?").
 - No punchy "it's X, not Y" lines, no "here's the thing," no forced three-part slogans.
 - Em dashes, semicolons, colons, and ellipses are fine when they're well used and used sparingly. Don't strip them out to avoid sounding like AI, and don't add them to sound like Stephanie.
+- No "statement, phrase" titles or lines: a heading or label with a phrase tacked on after a comma ("Three lines, with your teaching eye," "Annie, done with AI," "Keep going, one change at a time"). Write one plain heading or a full sentence ("Three lines to read with your teaching eye," "Annie with AI").
 - No slogan-style shorthand (compact catchphrases like "experience first, name second"). Say the plain thing in a full sentence.
 - The core idea is "your clinical eye and your teaching eye."
 
