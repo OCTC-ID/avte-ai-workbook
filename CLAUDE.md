@@ -9,7 +9,8 @@ Follow Stephanie's language notes: https://github.com/stephs-stuff/steph-ai-styl
 For this workbook in particular:
 - Coaching and friendly, still professional. Second person ("you"), contractions, plain verbs, short sentences.
 - "Test or assignment" over "assessment," except where it echoes the academy's Week 5 title.
-- No higher-ed jargon ("pedagogical," "leverage," "scaffold," "authentic assessment" → "assignments that show real skill").
+- No higher-ed jargon ("pedagogical," "leverage," "scaffold"). "Authentic assessment" is fine as a named idea: it's introduced and explained once in Chapter 6 ("one that asks students to apply what they know to a real situation, the way they would on the job"); elsewhere, plain wording like "the work students will do on the job" is fine.
+- Ask one plain question at a time. Avoid compressed either/or questions like "find this answer, or show they can do it?"; say what you're asking ("What would a student need to do to complete this?").
 - No punchy "it's X, not Y" lines, no "here's the thing," no forced three-part slogans.
 - Em dashes, semicolons, colons, and ellipses are fine when they're well used and used sparingly. Don't strip them out to avoid sounding like AI, and don't add them to sound like Stephanie.
 - No slogan-style shorthand (compact catchphrases like "experience first, name second"). Say the plain thing in a full sentence.
@@ -37,7 +38,7 @@ The line from start to finish. The academy objective this week rolls up to is "E
 | 6 | Create (AI-informed teaching approach) | One change, based on what AI did, then a re-test | The revised part and the one change |
 | 7 | Create (clear course AI-use expectation) | Course-level expectation, then a label and statement for the changed assignment | The course expectation, label, and statement |
 | 8 | Create | SEE Framework in our own words, mapped to Chapters 1 to 7 | Self-check on safely, ethically, effectively |
-| 9 | Create | Labels for the few assignments that count (where students show real skill), not every assignment | Labels and statements for up to three assignments |
+| 9 | Create | Labels for the few assignments that count (where students show what they can really do), not every assignment | Labels and statements for up to three assignments |
 | 10 | Create | Habits for students | A one-page student handout (prints on its own) |
 | 11 | Create | First conversation; what to do when work seems off (no detectors) | A conversation plan and a first step |
 | 12 | Create | Activities adapted from SEE formats, with vet tech examples | A plan to run one activity |
