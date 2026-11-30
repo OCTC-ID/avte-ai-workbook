@@ -54,7 +54,7 @@ Lean into AVTE branding, not OCTC's.
 - Serif headings, sans body.
 - Try It sections are the legal pad: the whole section is pale yellow with blue ruled lines and the red margin line; answer boxes inside are white.
 - Worked examples (`details.worked`, Chapter 6) are a plain white sheet stuck onto that pad: no lines, a slight tilt, a soft shadow, and the heart-paw favicon as a sticker on the top right corner. The answers are in Patrick Hand (self-hosted in `fonts/`, SIL OFL). Labels and headings stay in the regular fonts.
-- The Week 7 takeaway (`chapters/week7-takeaway.html`) is one legal-pad sheet (`.tk-pad`) with the heart-paw sticker; the participant's pulled answers and name/course are in Patrick Hand, labels in the regular fonts. It prints in color on one page (`print-color-adjust: exact`); check one page with full sample answers after any change. Use the handwritten font only in worked examples and the takeaway.
+- The Week 7 takeaway (`chapters/week7-takeaway.html`) is one legal-pad sheet (`.tk-pad`) with the heart-paw sticker; the participant's pulled answers and name/course sit in white boxes (red left edge) in Patrick Hand, labels in the regular fonts on the pad. It prints in color on one page (`print-color-adjust: exact`); check one page with full sample answers after any change. Use the handwritten font only in worked examples and the takeaway.
 
 ## Structure
 

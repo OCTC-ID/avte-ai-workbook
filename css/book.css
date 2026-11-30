@@ -593,16 +593,27 @@ textarea:focus, input[type="text"]:focus, select:focus { background-color: var(-
   font-size: 1.2rem; color: #1d2a4a;
 }
 .tk p[data-from] .empty, .tk p.empty { font-family: var(--sans); font-size: .95rem; }
+/* Each filled-in answer sits in a white box on the pad. The vertical
+   padding plus border adds exactly one ruled line, so the rules stay
+   lined up below each box. */
+.tk p[data-from] {
+  background: #fff;
+  border: 1px solid var(--pad-edge);
+  border-left: 4px solid var(--pad-margin);
+  border-radius: 6px;
+  padding: calc((var(--tk-line) - 2px) / 2) .75rem;
+}
 .tk .from { font-size: .82rem; color: var(--muted); line-height: var(--tk-line); }
 .tk-who { display: grid; gap: 0 1.5rem; }
 @media (min-width: 640px) { .tk-who { grid-template-columns: 1fr 1fr; } }
 .tk-who .field { margin: 0; }
 .tk-who label { display: block; font: 700 .95rem/var(--tk-line) var(--sans); color: var(--blue-dark); }
 .tk-who input[type="text"] {
-  width: 100%; height: var(--tk-line); line-height: var(--tk-line); padding: 0;
-  border: 0; border-radius: 0; background: transparent; box-shadow: none;
+  display: block; box-sizing: border-box;
+  width: 100%; height: calc(var(--tk-line) * 2); line-height: normal; padding: 0 .75rem; margin: 0;
+  background: #fff; border: 1px solid var(--pad-edge); border-left: 4px solid var(--pad-margin); border-radius: 6px;
 }
-.tk-who input[type="text"]:focus { outline: 2px solid var(--blue); outline-offset: 2px; background: transparent; }
+.tk-who input[type="text"]:focus { background: #fff; }
 @media (max-width: 600px) {
   .tk-pad { padding-left: 2rem; background-image:
     linear-gradient(90deg, transparent 1.25rem, var(--pad-margin) 1.25rem, var(--pad-margin) calc(1.25rem + 2px), transparent calc(1.25rem + 2px)),
@@ -614,7 +625,7 @@ textarea:focus, input[type="text"]:focus, select:focus { background-color: var(-
   .takeaway-page .sheet { padding: 0; font-size: 10pt; }
   .takeaway-page .book-footer, .takeaway-page .mobilebar { display: none; }
   .tk-pad {
-    --tk-line: 15pt;
+    --tk-line: 13pt;
     margin: 0; padding: 8pt 14pt 6pt 30pt; box-shadow: none;
     -webkit-print-color-adjust: exact; print-color-adjust: exact;
     background-position: 0 0, 0 8pt;
@@ -625,9 +636,11 @@ textarea:focus, input[type="text"]:focus, select:focus { background-color: var(-
   .tk-section > .verb { color: var(--blue); background: none; padding: 0; margin: 0; font-size: 9pt; line-height: var(--tk-line); }
   .tk-pad .kicker { font-size: 8.5pt; }
   .tk-section > .obj { font-size: 10pt; margin: 0; }
-  .tk { margin: 0 0 calc(var(--tk-line) / 2); }
+  .tk { margin: 0; }
+  .tk p[data-from] { margin-bottom: 0; }
   .tk h3 { font-size: 9.5pt; }
-  .tk p[data-from], .tk-who input[type="text"] { font-size: 12pt; }
+  .tk p[data-from], .tk-who input[type="text"] { font-size: 11pt; }
+  .tk-pad h1 { font-size: 16pt; }
   .tk .from { display: none; }
   @page { margin: .45in; }
 }
