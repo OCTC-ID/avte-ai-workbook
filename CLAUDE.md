@@ -14,6 +14,7 @@ For this workbook in particular:
 - No punchy "it's X, not Y" lines, no "here's the thing," no forced three-part slogans.
 - Em dashes, semicolons, colons, and ellipses are fine when they're well used and used sparingly. Don't strip them out to avoid sounding like AI, and don't add them to sound like Stephanie.
 - No "statement, phrase" titles or lines: a heading or label with a phrase tacked on after a comma ("Three lines, with your teaching eye," "Annie, done with AI," "Keep going, one change at a time"). Write one plain heading or a full sentence ("Three lines to read with your teaching eye," "Annie with AI").
+- The three labels (No AI, AI-supported, AI-integrated) are set in italics when they appear in running text ("Save <em>No AI</em> for work you can see happen"), the way style guides treat a term used as a term. They stay bold in the Chapter 7 and label-maker definition lists and plain on buttons, choices, and dropdowns. Don't put them in quotation marks.
 - No slogan-style shorthand (compact catchphrases like "experience first, name second"). Say the plain thing in a full sentence.
 - The core idea is "your clinical eye and your teaching eye."
 
