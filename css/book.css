@@ -548,31 +548,88 @@ textarea:focus, input[type="text"]:focus, select:focus { background-color: var(-
 .pulled dd { margin: 0; white-space: pre-wrap; }
 .pulled .empty, .tk .empty { color: var(--muted); font-style: italic; }
 
-/* ---------- Week 7 takeaway page ---------- */
-.tk-section { margin: 1.75rem 0 0; }
-.tk-section > .verb {
-  display: inline-block; font: 700 .74rem/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase;
-  color: #fff; background: var(--blue); border-radius: 999px; padding: .15rem .65rem;
+/* ---------- Week 7 takeaway page ----------
+   One legal-pad sheet: pale yellow, blue rules, red margin line, the
+   heart-paw sticker, and the participant's answers in Patrick Hand. */
+.tk-pad {
+  --tk-line: 1.75rem;
+  position: relative;
+  margin: 1.25rem 0 1.5rem;
+  padding: 1rem 1.5rem 1.25rem 3rem;
+  border: 1px solid var(--pad-edge);
+  border-radius: 6px;
+  background-color: var(--pad);
+  background-image:
+    linear-gradient(90deg, transparent 2rem, var(--pad-margin) 2rem, var(--pad-margin) calc(2rem + 2px), transparent calc(2rem + 2px)),
+    repeating-linear-gradient(to bottom, transparent 0, transparent calc(var(--tk-line) - 1px), var(--pad-rule) calc(var(--tk-line) - 1px), var(--pad-rule) var(--tk-line));
+  background-position: 0 0, 0 1rem;
+  box-shadow: 0 2px 8px rgba(20, 75, 142, .15);
 }
-.tk-section > .obj { font: 1.02rem/1.45 var(--serif); margin: .45rem 0 .75rem; }
-.tk { border-left: 4px solid var(--pad-margin); background: var(--pad); border-radius: 6px; padding: .55rem .85rem; margin: 0 0 .7rem; }
-.tk h3 { font: 700 .95rem/1.3 var(--sans); color: var(--blue-dark); margin: 0 0 .2rem; }
-.tk p { margin: 0; white-space: pre-wrap; }
-.tk .from { font-size: .82rem; color: var(--muted); margin-top: .2rem; }
-.tk-who { display: grid; gap: 0 1rem; }
+.tk-pad::before {
+  content: "";
+  position: absolute;
+  top: -20px; right: 22px;
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  background: url("../images/icon-192.png") center / cover;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .25);
+  transform: rotate(12deg);
+}
+.tk-pad .kicker { margin: 0; line-height: var(--tk-line); }
+.tk-pad h1 { margin: 0 0 var(--tk-line); line-height: calc(var(--tk-line) * 2); padding-right: 4rem; }
+.tk-section { margin: var(--tk-line) 0 0; }
+.tk-section { line-height: var(--tk-line); }
+.tk-section > .verb {
+  display: table; font: 700 .74rem/1.4rem var(--sans); letter-spacing: .12em; text-transform: uppercase;
+  color: #fff; background: var(--blue); border-radius: 999px; padding: 0 .65rem; margin: .175rem 0;
+}
+.tk-section > .obj { font: 1.02rem/var(--tk-line) var(--serif); margin: 0 0 var(--tk-line); }
+.tk { margin: 0 0 var(--tk-line); }
+.tk h3 { font: 700 .95rem/var(--tk-line) var(--sans); color: var(--blue-dark); margin: 0; }
+.tk p { margin: 0; white-space: pre-wrap; line-height: var(--tk-line); }
+.tk p[data-from], .tk-who input[type="text"] {
+  font-family: "Patrick Hand", "Segoe Print", "Comic Sans MS", sans-serif;
+  font-size: 1.2rem; color: #1d2a4a;
+}
+.tk p[data-from] .empty, .tk p.empty { font-family: var(--sans); font-size: .95rem; }
+.tk .from { font-size: .82rem; color: var(--muted); line-height: var(--tk-line); }
+.tk-who { display: grid; gap: 0 1.5rem; }
 @media (min-width: 640px) { .tk-who { grid-template-columns: 1fr 1fr; } }
+.tk-who .field { margin: 0; }
+.tk-who label { display: block; font: 700 .95rem/var(--tk-line) var(--sans); color: var(--blue-dark); }
+.tk-who input[type="text"] {
+  width: 100%; height: var(--tk-line); line-height: var(--tk-line); padding: 0;
+  border: 0; border-radius: 0; background: transparent; box-shadow: none;
+}
+.tk-who input[type="text"]:focus { outline: 2px solid var(--blue); outline-offset: 2px; background: transparent; }
+@media (max-width: 600px) {
+  .tk-pad { padding-left: 2rem; background-image:
+    linear-gradient(90deg, transparent 1.25rem, var(--pad-margin) 1.25rem, var(--pad-margin) calc(1.25rem + 2px), transparent calc(1.25rem + 2px)),
+    repeating-linear-gradient(to bottom, transparent 0, transparent calc(var(--tk-line) - 1px), var(--pad-rule) calc(var(--tk-line) - 1px), var(--pad-rule) var(--tk-line)); }
+  .tk-pad::before { width: 50px; height: 50px; right: 12px; top: -16px; }
+}
 @media print {
   .no-print, .chapter-nav, .page-tools { display: none !important; }
-  .takeaway-page .sheet { padding: 0; font-size: 10.5pt; line-height: 1.35; }
-  .takeaway-page h1 { font-size: 18pt; margin: 0 0 .2rem; }
-  .takeaway-page .tk { padding: .3rem .5rem; margin: 0 0 .35rem; background: #fffbe6; }
-  .takeaway-page .tk-section { margin-top: .6rem; }
-  .takeaway-page .tk .from { display: none; }
-  .takeaway-page .field { margin: .2rem 0; }
-  .takeaway-page input[type="text"] { border: 0; background: none; padding: 0; }
-  .takeaway-page .book-footer { display: none; }
-  .tk-section > .verb, .objective-tag .verb, .objective-tag .verb.prep { color: var(--blue); background: none; padding: 0; font-size: 10pt; }
-  @page { margin: .5in; }
+  .takeaway-page .sheet { padding: 0; font-size: 10pt; }
+  .takeaway-page .book-footer, .takeaway-page .mobilebar { display: none; }
+  .tk-pad {
+    --tk-line: 15pt;
+    margin: 0; padding: 8pt 14pt 6pt 30pt; box-shadow: none;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    background-position: 0 0, 0 8pt;
+  }
+  .tk-pad::before { width: 44px; height: 44px; top: 6pt; right: 10pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .tk-pad h1 { font-size: 17pt; line-height: calc(var(--tk-line) * 2); margin: 0; }
+  .tk-section { margin: 0; }
+  .tk-section > .verb { color: var(--blue); background: none; padding: 0; margin: 0; font-size: 9pt; line-height: var(--tk-line); }
+  .tk-pad .kicker { font-size: 8.5pt; }
+  .tk-section > .obj { font-size: 10pt; margin: 0; }
+  .tk { margin: 0 0 calc(var(--tk-line) / 2); }
+  .tk h3 { font-size: 9.5pt; }
+  .tk p[data-from], .tk-who input[type="text"] { font-size: 12pt; }
+  .tk .from { display: none; }
+  @page { margin: .45in; }
 }
 .chapter-quote {
   margin: 1.5rem 0; padding: 1rem 1.25rem; background: var(--paper);
