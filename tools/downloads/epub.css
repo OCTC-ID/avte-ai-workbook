@@ -16,7 +16,7 @@ a { color: #144b8e; }
 .choice-list { margin: .2em 0 .4em; }
 pre { white-space: pre-wrap; font-family: monospace; font-size: .85em; background: #f4f6f9; padding: .6em .8em; border: 1px solid #d5dbe3; }
 .note { color: #4d5966; font-size: .9em; font-style: italic; }
-.worked { background: #fffbe6; border-left: 3px solid #ef3340; padding: .6em .9em; }
+.worked { background: #fff; border: 1px solid #d5dbe3; padding: .6em .9em; }
 .worked li, .worked .worked-body p { font-family: "Patrick Hand", "Segoe Print", sans-serif; font-size: 1.15em; color: #1d2a4a; }
 .worked strong { font-family: sans-serif; font-size: .85em; }
 table { border-collapse: collapse; width: 100%; font-size: .9em; }

@@ -51,9 +51,9 @@ Answers from other chapters are read with `data-from="page-stem:key"` (see `load
 Lean into AVTE branding, not OCTC's.
 - Amaranth `#ef3340` for large accents, rules, the cover band, and the legal-pad margin line only (4.0:1 on white).
 - Deep blue `#144b8e` for headings, links, and any small text. `#c8102e` for small text that must read as red.
-- Every place participants write is pale legal-pad yellow (`--pad`) with the red margin line.
 - Serif headings, sans body.
-- Worked examples (`details.worked`, Chapter 6) look like a filled-in legal pad: ruled lines, red margin line, and the answers in Patrick Hand (self-hosted in `fonts/`, SIL OFL). Labels and headings stay in the regular fonts. Use the handwritten font nowhere else.
+- Try It sections are the legal pad: the whole section is pale yellow with blue ruled lines and the red margin line; answer boxes inside are white.
+- Worked examples (`details.worked`, Chapter 6) are a plain white sheet stuck onto that pad: no lines, a slight tilt, a soft shadow, and the heart-paw favicon as a sticker on the top right corner. The answers are in Patrick Hand (self-hosted in `fonts/`, SIL OFL). Labels and headings stay in the regular fonts. Use the handwritten font nowhere else.
 
 ## Structure
 
