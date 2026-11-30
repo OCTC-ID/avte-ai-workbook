@@ -934,3 +934,4 @@ footer.site-footer {
   .chat details, .doc-sheet { display: block; }
   .chat details > *, .doc-sheet > * { display: block; }
 }
+.resource-list li { margin-bottom: .6rem; }
