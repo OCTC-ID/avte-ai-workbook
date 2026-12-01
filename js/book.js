@@ -15,10 +15,10 @@
      Facilitator access: a password unlocks everything in one browser. Only its
      SHA-256 hash is stored here. Add ?preview=0 to any address to lock again. ---- */
   var RELEASE = {
-    part2: '2026-12-01T16:00:00-05:00',  // 4:00 pm ET / 3:00 pm CT, three hours before the session
-    part3: '2026-12-01T20:15:00-05:00'   // 8:15 pm ET / 7:15 pm CT, when the session ends
+    part2: '2026-12-01T00:00:00-05:00',  // opened early on Dec 1 at Stephanie's request
+    part3: '2026-12-01T00:00:00-05:00'   // opened early on Dec 1 at Stephanie's request
   };
-  var RELEASE_TEXT = { part2: 'December 1 at 4:00 pm Eastern (3:00 pm Central)', part3: 'December 1 at 8:15 pm Eastern (7:15 pm Central), after our session' };
+  var RELEASE_TEXT = { part2: 'December 1', part3: 'December 1' };
   var PASS_HASH = 'bd44280d67536471e51198787e613428121507a663095bcac3d1f8e985e0db11';
   try { if (/[?&]preview=0/.test(location.search)) localStorage.removeItem('avte-wb:preview'); } catch (e) {}
   function previewing() { try { return localStorage.getItem('avte-wb:preview') === PASS_HASH; } catch (e) { return false; } }
