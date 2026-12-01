@@ -299,6 +299,9 @@
       el.textContent = v || el.getAttribute('data-empty') || 'Not filled in yet.';
       el.classList.toggle('empty', !v);
     });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-hide-empty]'), function (box) {
+      box.hidden = !!box.querySelector('.empty');
+    });
   }
   fillPulled();
   window.addEventListener('pageshow', fillPulled);
