@@ -8,6 +8,23 @@
   var LAST_UPDATED = 'December 1, 2026';
   Array.prototype.forEach.call(document.querySelectorAll('[data-version]'), function (el) { el.textContent = VERSION; });
   Array.prototype.forEach.call(document.querySelectorAll('[data-updated]'), function (el) { el.textContent = LAST_UPDATED; });
+  // Contact line in the footer. The address is put together here so it isn't plain text in the HTML.
+  (function () {
+    var about = document.querySelector('.site-footer .footer-about');
+    if (!about || about.querySelector('.footer-contact')) return;
+    var addr = ['stephanie.self', 'kctcs.edu'].join('@');
+    var p = document.createElement('p');
+    p.className = 'footer-contact';
+    p.appendChild(document.createTextNode('Questions or ideas? Email '));
+    var a = document.createElement('a');
+    a.href = 'mailto:' + addr;
+    a.textContent = 'Stephanie Self';
+    a.setAttribute('aria-label', 'Email Stephanie Self at ' + addr);
+    p.appendChild(a);
+    p.appendChild(document.createTextNode('.'));
+    var credit = about.querySelector('p:nth-of-type(2)');
+    about.insertBefore(p, credit ? credit.nextSibling : null);
+  })();
 
   /* ---- When each part opens. Before its date, a part's chapters show as
      coming soon in the contents and on the cover, and its pages show a notice
