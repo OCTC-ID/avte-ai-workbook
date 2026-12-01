@@ -104,14 +104,23 @@
 
       <p class="step-label">Step 1</p>
       <h3 style="margin-top:0">The assignment as it is now</h3>
-      <div class="pulled">
-        <span class="card-label">From Chapters 3 and 5</span>
-        <dl>
-          <dt>Your test or assignment</dt><dd data-from="03-let-ai-take-your-test:t-name"></dd>
-          <dt>Did AI pass?</dt><dd data-from="03-let-ai-take-your-test:t-result"></dd>
-          <dt>Where AI struggled</dt><dd data-from="03-let-ai-take-your-test:t-struggle"></dd>
-          <dt>What AI handled most easily</dt><dd data-from="05-clinical-eye-and-teaching-eye:q-easiest"></dd>
-        </dl>
+      <p class="note">If you did Chapters 3 and 5, your answers are filled in below. If not, that&rsquo;s fine. Pick any assignment you teach, or the <a href="../resources/sample-assignment.html">ready-made case</a>, and fill in what you can.</p>
+      <div class="field">
+        <label for="p-name">Your test or assignment</label>
+        <input type="text" id="p-name" data-save="p-name" data-prefill="03-let-ai-take-your-test:t-name">
+      </div>
+      <div class="field">
+        <label for="p-result">Did AI pass?</label>
+        <span class="hint">Passed, partly, or failed. If you haven&rsquo;t tried it, take a guess.</span>
+        <input type="text" id="p-result" data-save="p-result" data-prefill="03-let-ai-take-your-test:t-result">
+      </div>
+      <div class="field">
+        <label for="p-struggle">Where AI struggled</label>
+        <textarea id="p-struggle" data-save="p-struggle" data-prefill="03-let-ai-take-your-test:t-struggle"></textarea>
+      </div>
+      <div class="field">
+        <label for="p-easiest">What AI handled most easily</label>
+        <textarea id="p-easiest" data-save="p-easiest" data-prefill="05-clinical-eye-and-teaching-eye:q-easiest"></textarea>
       </div>
       <div class="field">
         <label for="p-now">What does this part ask students to do right now?</label>
@@ -129,7 +138,7 @@
           <label><input type="radio" name="p-part" value="criteria" data-save="p-part"> What good looks like (Criteria)</label>
         </div>
       </fieldset>
-      <p class="note">In Chapter 4 you said the thinnest part was: <strong data-from="04-a-quick-look-at-tilt:tilt-thin" data-empty="(not filled in yet)"></strong></p>
+      <p class="note" data-hide-empty>In Chapter 4 you said the thinnest part was: <strong data-from="04-a-quick-look-at-tilt:tilt-thin" data-empty="(not filled in yet)"></strong></p>
       <div class="card ready">
         <span class="card-label">Already working? Celebrate it</span>
         <p>Maybe AI struggled with your assignment, or you know from grading that your students really do this work themselves. That&rsquo;s worth celebrating. Name what makes it work, then pick the part that protects it. Often that&rsquo;s <strong>why it matters</strong>: one line that tells students why their own work counts here. A change that protects what already works is a real change.</p>
@@ -228,6 +237,6 @@
 </footer>
 </div>
 </div>
-<script src="../js/book.js?v=26"></script>
+<script src="../js/book.js?v=27"></script>
 </body>
 </html>
