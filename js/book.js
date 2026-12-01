@@ -5,7 +5,7 @@
 
   /* ---- Edition: change these two lines when you publish an update ---- */
   var VERSION = 'Fall 2026';
-  var LAST_UPDATED = 'November 25, 2026';
+  var LAST_UPDATED = 'December 1, 2026';
   Array.prototype.forEach.call(document.querySelectorAll('[data-version]'), function (el) { el.textContent = VERSION; });
   Array.prototype.forEach.call(document.querySelectorAll('[data-updated]'), function (el) { el.textContent = LAST_UPDATED; });
 
