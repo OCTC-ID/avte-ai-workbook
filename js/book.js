@@ -77,6 +77,7 @@
   var TOC = [
     { part: 'Start here' },
     { href: 'index.html', title: 'Cover and how this works' },
+    { href: 'resources/getting-started-with-ai.html', title: 'New to AI? Getting started' },
     { part: 'Part 1 · Before we meet' },
     { n: 1, track: true, href: 'chapters/01-what-ai-can-and-cant-do.html', title: 'What AI tools can and can’t do' },
     { n: 2, track: true, href: 'chapters/02-try-it-for-you.html', title: 'Try it on something just for you' },
